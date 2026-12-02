@@ -18,21 +18,15 @@ typedef struct{
     int Buscar;
 } Mandar;
 void* Fecha_por_consola(void* Argumento){
-    int Segundos = 2;
-    while(Segundos <= 20){
-        if((int)(clock() / CLOCKS_PER_SEC) >= Segundos){
-            system("date");
-            Segundos += 2;
-        }
+    for(int i = 0; i <= 20 / 2; i++){
+        system("date");
+        sleep(2);
     }
 }
 void* Fecha_por_archivo(void* Argumento){
-    int Segundos = 3;
-    while(Segundos <= 20){
-        if((int)(clock() / CLOCKS_PER_SEC) >= Segundos){
-            system("date > Fecha.txt");
-            Segundos += 3;
-        }
+    for(int i = 0; i <= 20 / 3; i++){
+        system("date > Fecha.txt");
+        sleep(3);
     }
 }
 void* Buscar(void* Argumento){

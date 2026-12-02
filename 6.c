@@ -33,6 +33,6 @@ int main(){
         if(i & 1) v -= Valores[i];
         else v += Valores[i];
     }
-    printf("%.22Lf", v);
+    printf("%.22Lf\n", v);
     return 0;
 }
