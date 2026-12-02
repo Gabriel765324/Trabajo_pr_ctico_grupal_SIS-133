@@ -162,7 +162,9 @@ int main(){
         }
         cout<<"Presiona una tecla para seguir.\n";
         cin.ignore();
-        char Nada = cin.get();
+        char Nada[44];
+        cin.getline(Nada, 44);
     }
+    cout<<"\033[2J\033[H";
     return 0;
 }

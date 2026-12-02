@@ -19,7 +19,7 @@ void* Producir(void* Argumento){
         int Aleatorio = random();
         sem_wait(&Sem_foro_vac_o);
         pthread_mutex_lock(&M_tex);
-        Arreglo[Consumidor] = Aleatorio;
+        Arreglo[Productor] = Aleatorio;
         Productor = (Productor + 1) % n;
         pthread_mutex_unlock(&M_tex);
         sem_post(&Sem_foro_lleno);
